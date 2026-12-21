@@ -1,40 +1,78 @@
 <div align="center">
 
-# CalcBasis
+<a href="https://calcbasis.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CalcBasis/calcbasis/main/site/public/brand/calcbasis-wordmark-on-ink.svg">
+    <img src="https://raw.githubusercontent.com/CalcBasis/calcbasis/main/site/public/brand/calcbasis-wordmark.svg" alt="CalcBasis" width="300">
+  </picture>
+</a>
 
-**AI 에이전트를 위한 신뢰할 수 있는 공학 계산.**
+### AI 에이전트가 계산 과정을 보여 줄 수 있는 공학 계산.
 
 **[English](https://github.com/CalcBasis) · [简体中文](https://github.com/CalcBasis/.github/blob/main/profile/README.zh-CN.md) · [日本語](https://github.com/CalcBasis/.github/blob/main/profile/README.ja.md) · [한국어](https://github.com/CalcBasis/.github/blob/main/profile/README.ko.md) · [Deutsch](https://github.com/CalcBasis/.github/blob/main/profile/README.de.md) · [Français](https://github.com/CalcBasis/.github/blob/main/profile/README.fr.md) · [Español](https://github.com/CalcBasis/.github/blob/main/profile/README.es.md)**
 
 [![MCP Checkup](https://mcpcheckup.com/badge/calcbasis/mcp.svg)](https://mcpcheckup.com/check/calcbasis/mcp)
+[![Glama](https://glama.ai/mcp/servers/CalcBasis/calcbasis/badge)](https://glama.ai/mcp/servers/CalcBasis/calcbasis)
+[![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](https://github.com/CalcBasis/calcbasis/blob/main/LICENSE)
 
 </div>
 
-> [!NOTE]
-> CalcBasis는 **초기 개발 단계**입니다. 아직 사용 가능한 릴리스는 없으며, PyPI와 npm의 패키지는 이름만 선점한 상태입니다. 진행 상황은 이 조직을 Star 또는 Watch 하여 확인하세요.
+> [!TIP]
+> **공개 베타: 무료, 로그인 불필요.** AI 에이전트에 주소 하나만 추가하면 모든 계산을 검색하고, 설명을 보고, 실행할 수 있습니다:
+>
+> ```text
+> https://mcp.calcbasis.com/mcp
+> ```
+>
+> Claude Code에서:
+>
+> ```bash
+> claude mcp add --transport http calcbasis https://mcp.calcbasis.com/mcp
+> ```
+>
+> 다른 클라이언트와 베타 사용 한도는 [빠른 시작](https://github.com/CalcBasis/calcbasis/blob/main/docs/quickstart.md)을 참고하세요.
 
-## 무엇을 만들고 있나요
+## 우리가 만드는 것
 
-CalcBasis는 오픈소스 공학 계산 엔진이자 [MCP](https://modelcontextprotocol.io) 서버입니다. AI 에이전트가 공식을 추측하는 대신 검증 가능한 공학 계산을 실행할 수 있게 합니다.
+CalcBasis는 [MCP](https://modelcontextprotocol.io) 서버를 갖춘 오픈소스 공학 계산 엔진입니다. 에이전트는 공식을 추측하는 대신 검증된 방법을 호출하고, 단위, 사용된 공식, 출처, 적용 범위 검사, 재현 가능한 해시를 함께 받습니다. 엔지니어는 모든 숫자를 확인할 수 있습니다.
 
-**기계 공학과 제조**부터 시작합니다: 나사 체결 및 볼트 조인트, 용접, 배관.
+## 다루는 분야
 
-## 신뢰할 수 있는 이유
+카탈로그에 986개의 계산이 있으며(2026년 12월), 검증 사례를 통과하는 대로 계속 추가됩니다.
 
-- **단위 필수**: 모든 입력과 출력에 단위가 있으며, 단위가 맞지 않으면 거부합니다.
-- **적용 범위 검사**: 각 방법은 적용 범위를 명시하고, 범위를 벗어난 입력에는 경고합니다.
-- **출처 명시**: 모든 결과에 근거가 되는 표준 또는 참고 방법을 밝힙니다.
-- **검증 예제**: 각 방법에 계산 예제를 포함하고 CI에서 자동 실행합니다.
-- **공개 정오표**: 오류는 수정 내용과 영향받는 버전과 함께 공개 기록합니다.
+| 분야 | 오픈소스 | 호스팅 서비스 |
+| --- | ---: | ---: |
+| 🔩 나사 체결과 용접 | 90 | 35 |
+| 🛢️ 배관 | 209 | 11 |
+| ⚗️ 압력용기와 열교환기 | 210 | 36 |
+| 🏗️ 강구조 | 388 | – |
+| 🌬️ 하중 | 7 | – |
+
+AISC 360, EN 1993, GB 50017, ASME B31.3, ASME VIII, GB/T 150, GB/T 151, API 520, VDI 2230, IIW, ASCE 7 등의 방법을 출처와 함께 인용하며, 규격 원문은 복제하지 않습니다.
+
+## 믿을 수 있는 이유
+
+- **단위 필수.** 차원이 있는 입력에 단위가 없으면 추측하지 않고 거부합니다.
+- **적용 범위 검사.** 각 방법은 적용 범위를 명시하며, 범위를 벗어난 입력은 거부하거나 경고합니다.
+- **출처 명시.** 모든 결과에 근거가 된 규격 조항이나 문헌을 밝힙니다.
+- **검증 사례.** 6,000개가 넘는 사례(문헌 예제, 손계산, 경계 및 거부 사례)가 CI에서 실행됩니다.
+- **버전 관리와 재현성.** 모든 결과에 계산 버전과 `result_hash`가 붙습니다. 버전을 올리지 않고 계산을 바꾸면 CI가 거부합니다.
+- **공개 정오표.** 모든 변경과 확인된 오류를 결과에 미치는 영향과 함께 공개합니다.
 
 ## 오픈 코어
 
-- 코어 엔진은 **AGPL-3.0** 라이선스입니다. 셀프 호스팅은 영구 무료입니다.
-- 사용량 기반 과금의 클라우드 서비스를 계획 중입니다.
-- 기여를 환영합니다. 기여자는 CLA에 서명합니다.
+- 엔진과 계산은 **AGPL-3.0** 라이선스입니다. 자체 호스팅은 영원히 무료입니다.
+- 호스팅 서비스는 베타 기간 동안 무료이며, 이후 계정마다 넉넉한 무료 사용량을 두고 초과분에 사용량 기반 요금을 적용할 예정입니다.
+- 일부 고급 계산은 호스팅 서비스에서만 제공되지만, 결과에는 공식과 출처가 그대로 표시됩니다.
+- 오류 제보를 환영합니다. `report_issue` 도구나 GitHub issue로 알려 주세요.
 
 ## 링크
 
 - 웹사이트: [calcbasis.com](https://calcbasis.com)
+- 계산 둘러보기: [calcbasis.com/calculations](https://calcbasis.com/calculations/)
 - 메인 저장소: [CalcBasis/calcbasis](https://github.com/CalcBasis/calcbasis)
-- 패키지(현재 이름 선점용): PyPI 및 npm의 `calcbasis`, `calcbasis-mechanical`
+- MCP 엔드포인트: `https://mcp.calcbasis.com/mcp`
+
+---
+
+<sub>계산 결과는 참고용이며 자격을 갖춘 엔지니어의 검토가 필요합니다. CalcBasis는 어떠한 공학적 인증이나 승인도 제공하지 않습니다.</sub>
