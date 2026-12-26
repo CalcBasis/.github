@@ -38,24 +38,31 @@ CalcBasis ist eine quelloffene Rechen-Engine für das Ingenieurwesen mit einem [
 
 ## Was abgedeckt ist
 
-986 Berechnungen im Katalog (Dezember 2026); weitere kommen hinzu, sobald sie ihre Prüffälle bestehen.
+Mehr als 5.000 Berechnungen im Katalog (Dezember 2026); weitere kommen hinzu, sobald sie ihre Prüffälle bestehen.
 
 | Bereich | Open Source | Gehosteter Dienst |
 | --- | ---: | ---: |
-| 🔩 Schraubenverbindungen und Schweißnähte | 90 | 35 |
-| 🛢️ Rohrleitungen | 209 | 11 |
-| ⚗️ Druckbehälter und Wärmeübertrager | 210 | 36 |
-| 🏗️ Stahlbau | 388 | – |
-| 🌬️ Lasten | 7 | – |
+| ⚙️ **Maschinen und Fertigung**: Schrauben, Schweißnähte, Maschinenelemente, Hydraulik, Zerspanung, Krane, Förderer | 1014 | 245 |
+| 🛢️ **Rohrleitungen, Behälter und Strömungsmaschinen**: Rohrleitungen, Druckbehälter, Wärmeübertrager, Tanks, Pumpen, Ventilatoren, Verdichter | 706 | 81 |
+| 🔥 **Verfahrenstechnik und Wärme**: Abscheider, Reaktoren, Verdampfung, Trocknung, Wärmeübertragung, Klimatechnik | 476 | 42 |
+| 🏗️ **Tragwerke und Lasten**: Wind-, Schnee- und Erdbebenlasten, Stahl, Aluminium, Beton, Gründungen | 2181 | 307 |
 
 Verfahren aus AISC 360, EN 1993, GB 50017, ASME B31.3, ASME VIII, GB/T 150, GB/T 151, API 520, VDI 2230, IIW, ASCE 7 und weiteren, jeweils zitiert, nie kopiert.
+
+## Helfen Sie uns, Fehler zu finden
+
+Rechnen Sie etwas nach, dessen Ergebnis Sie schon kennen: ein Lehrbuchbeispiel, Ihre eigene Tabelle, ein abgeschlossenes Projekt. Wenn das Ergebnis nicht passt oder eine Berechnung fehlt, sagen Sie es uns. Sie müssen sich nicht sicher sein.
+
+- **Auf GitHub:** [Issue anlegen](https://github.com/CalcBasis/calcbasis/issues/new/choose).
+- **Über Ihren Agenten:** Sagen Sie: „Das Ergebnis sieht falsch aus. Melde es an CalcBasis.“ Ein GitHub-Konto ist nicht nötig.
+- **Wie es weitergeht:** Wir prüfen die Meldung an der Quelle. Ein bestätigter Fehler wird behoben und steht in den [öffentlichen Errata](https://calcbasis.com/errata/), auf Wunsch mit Ihrem Namen.
 
 ## Warum man ihr vertrauen kann
 
 - **Einheiten sind Pflicht.** Eine dimensionsbehaftete Eingabe ohne Einheit wird abgewiesen, nie geraten.
 - **Gültigkeitsprüfungen.** Jedes Verfahren nennt seinen Anwendungsbereich; Eingaben außerhalb werden abgewiesen oder markiert.
 - **Zitierte Quellen.** Jedes Ergebnis nennt die Normstelle oder Veröffentlichung, aus der es stammt.
-- **Prüffälle.** Mehr als 6.000 Fälle (veröffentlichte Beispiele, Handrechnungen, Grenz- und Ablehnungsfälle) laufen in der CI.
+- **Prüffälle.** Mehr als 30.000 Fälle (veröffentlichte Beispiele, Handrechnungen, Grenz- und Ablehnungsfälle) laufen in der CI.
 - **Versioniert und reproduzierbar.** Jedes Ergebnis trägt die Version der Berechnung und einen `result_hash`; die CI lehnt eine geänderte Berechnung ohne neue Version ab.
 - **Öffentliche Errata.** Jede Änderung und jeder bestätigte Fehler wird offen protokolliert, mit der Auswirkung auf die Ergebnisse.
 
@@ -64,7 +71,6 @@ Verfahren aus AISC 360, EN 1993, GB 50017, ASME B31.3, ASME VIII, GB/T 150, GB/T
 - Die Engine und ihre Berechnungen stehen unter **AGPL-3.0**. Selbst-Hosting ist dauerhaft kostenlos.
 - Der gehostete Dienst ist während der Beta kostenlos; später gibt es pro Konto ein großzügiges Freikontingent und darüber nutzungsabhängige Abrechnung.
 - Einige fortgeschrittene Berechnungen gibt es nur im gehosteten Dienst; auch sie zeigen ihre Formeln und Quellen.
-- Korrekturen sind willkommen: Melden Sie ein falsches Ergebnis mit dem Werkzeug `report_issue` oder als GitHub-Issue.
 
 ## Links
 
