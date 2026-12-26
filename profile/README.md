@@ -38,24 +38,31 @@ CalcBasis is an open-source engineering calculation engine with an [MCP](https:/
 
 ## What it covers
 
-986 calculations in the catalog (December 2026), and more are added as they pass their verification cases.
+More than 5,000 calculations in the catalog (December 2026), and more are added as they pass their verification cases.
 
 | Area | Open source | Hosted service |
 | --- | ---: | ---: |
-| 🔩 Threaded fasteners and welds | 90 | 35 |
-| 🛢️ Piping | 209 | 11 |
-| ⚗️ Pressure vessels and heat exchangers | 210 | 36 |
-| 🏗️ Structural steel | 388 | – |
-| 🌬️ Loads | 7 | – |
+| ⚙️ **Machines and manufacturing**: bolts, welds, machine elements, hydraulics, machining, cranes, conveyors | 1,014 | 245 |
+| 🛢️ **Piping, vessels and rotating equipment**: piping, pressure vessels, heat exchangers, tanks, pumps, fans, compressors | 706 | 81 |
+| 🔥 **Process and thermal**: separators, reactors, evaporation, drying, heat transfer, air conditioning | 476 | 42 |
+| 🏗️ **Structures and loads**: wind, snow and earthquake loads, steel, aluminium, concrete, foundations | 2,181 | 307 |
 
 Methods from AISC 360, EN 1993, GB 50017, ASME B31.3, ASME VIII, GB/T 150, GB/T 151, API 520, VDI 2230, IIW, ASCE 7 and more, each cited, never copied.
+
+## Help us find the mistakes
+
+Run a calculation you already know the answer to: a textbook example, your own spreadsheet, a finished job. If the result does not match, or the calculation you need is missing, tell us. You do not have to be sure.
+
+- **On GitHub:** [open an issue](https://github.com/CalcBasis/calcbasis/issues/new/choose).
+- **From your agent:** say *"That result looks wrong. Report it to CalcBasis."* No GitHub account needed.
+- **What happens next:** we check the report against the source. A confirmed error is fixed and listed in the [public errata](https://calcbasis.com/errata/), with credit to you if you want it.
 
 ## Why trust it
 
 - **Units required.** A dimensioned input without a unit is refused, never guessed.
 - **Validity checks.** Each method states where it applies; inputs outside that range are refused or flagged.
 - **Cited sources.** Every result names the standard clause or publication it comes from.
-- **Verification cases.** More than 6,000 cases (published examples, hand calculations, boundary and reject cases) run in CI.
+- **Verification cases.** More than 30,000 cases (published examples, hand calculations, boundary and reject cases) run in CI.
 - **Versioned and reproducible.** Every result carries the calculation version and a `result_hash`; CI refuses a changed calculation without a new version.
 - **Public errata.** Every change and every confirmed error is logged in the open, with the effect on results.
 
@@ -64,7 +71,6 @@ Methods from AISC 360, EN 1993, GB 50017, ASME B31.3, ASME VIII, GB/T 150, GB/T 
 - The engine and its calculations are licensed under **AGPL-3.0**. Self-hosting is free, forever.
 - The hosted service is free during the beta; later, a generous free allowance per account with usage-based billing beyond it.
 - A small set of advanced calculations is offered only in the hosted service, and still shows its formulas and sources.
-- Corrections are welcome: report a wrong result with the `report_issue` tool or a GitHub issue.
 
 ## Links
 

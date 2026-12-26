@@ -38,24 +38,31 @@ CalcBasis es un motor de cálculo de ingeniería de código abierto con un servi
 
 ## Qué cubre
 
-986 cálculos en el catálogo (diciembre de 2026); se añaden más a medida que superan sus casos de verificación.
+Más de 5.000 cálculos en el catálogo (diciembre de 2026); se añaden más a medida que superan sus casos de verificación.
 
 | Área | Código abierto | Servicio alojado |
 | --- | ---: | ---: |
-| 🔩 Uniones roscadas y soldaduras | 90 | 35 |
-| 🛢️ Tuberías | 209 | 11 |
-| ⚗️ Recipientes a presión e intercambiadores | 210 | 36 |
-| 🏗️ Estructuras de acero | 388 | – |
-| 🌬️ Cargas | 7 | – |
+| ⚙️ **Máquinas y fabricación**: tornillos, soldaduras, elementos de máquinas, hidráulica, mecanizado, grúas, transportadores | 1014 | 245 |
+| 🛢️ **Tuberías, recipientes y máquinas rotativas**: tuberías, recipientes a presión, intercambiadores, tanques, bombas, ventiladores, compresores | 706 | 81 |
+| 🔥 **Procesos y calor**: separadores, reactores, evaporación, secado, transferencia de calor, climatización | 476 | 42 |
+| 🏗️ **Estructuras y cargas**: viento, nieve y sismo, acero, aluminio, hormigón, cimentaciones | 2181 | 307 |
 
 Métodos de AISC 360, EN 1993, GB 50017, ASME B31.3, ASME VIII, GB/T 150, GB/T 151, API 520, VDI 2230, IIW, ASCE 7 y otros, siempre citados, nunca copiados.
+
+## Ayúdenos a encontrar los errores
+
+Ejecute un cálculo cuya respuesta ya conozca: un ejemplo de un libro, su propia hoja de cálculo, un trabajo terminado. Si el resultado no coincide, o falta el cálculo que necesita, díganoslo. No hace falta estar seguro.
+
+- **En GitHub:** [abra una issue](https://github.com/CalcBasis/calcbasis/issues/new/choose).
+- **Desde su agente:** diga «Ese resultado parece incorrecto. Informa a CalcBasis.» No necesita cuenta de GitHub.
+- **Qué ocurre después:** comprobamos el aviso con la fuente. Un error confirmado se corrige y se publica en la [fe de erratas](https://calcbasis.com/errata/), con su nombre si lo desea.
 
 ## Por qué confiar en él
 
 - **Unidades obligatorias.** Un dato con dimensiones sin unidad se rechaza, nunca se adivina.
 - **Comprobaciones de validez.** Cada método indica dónde es aplicable; los datos fuera de ese rango se rechazan o se señalan.
 - **Fuentes citadas.** Cada resultado indica el apartado de la norma o la publicación de la que procede.
-- **Casos de verificación.** Más de 6.000 casos (ejemplos publicados, cálculos a mano, casos límite y de rechazo) se ejecutan en CI.
+- **Casos de verificación.** Más de 30.000 casos (ejemplos publicados, cálculos a mano, casos límite y de rechazo) se ejecutan en CI.
 - **Versionado y reproducible.** Cada resultado lleva la versión del cálculo y un `result_hash`; la CI rechaza un cálculo modificado sin versión nueva.
 - **Erratas públicas.** Cada cambio y cada error confirmado se registran en público, con su efecto en los resultados.
 
@@ -64,7 +71,6 @@ Métodos de AISC 360, EN 1993, GB 50017, ASME B31.3, ASME VIII, GB/T 150, GB/T 1
 - El motor y sus cálculos tienen licencia **AGPL-3.0**. El autoalojamiento es gratuito, para siempre.
 - El servicio alojado es gratuito durante la beta; después, una cuota gratuita generosa por cuenta y facturación por uso por encima de ella.
 - Algunos cálculos avanzados solo se ofrecen en el servicio alojado, y también muestran sus fórmulas y fuentes.
-- Las correcciones son bienvenidas: informe de un resultado erróneo con la herramienta `report_issue` o con una issue de GitHub.
 
 ## Enlaces
 
