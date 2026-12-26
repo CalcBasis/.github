@@ -53,9 +53,9 @@ CalcBasis 是一个开源的工程计算引擎，并提供 [MCP](https://modelco
 
 拿一个你已经知道答案的计算来试：课本例题、自己的计算表、做完的项目都行。结果对不上，或者没有你要的计算，就告诉我们。不需要有十足把握。
 
-- **在 GitHub 上：**[提一个 issue](https://github.com/CalcBasis/calcbasis/issues/new/choose)，用中文写也可以。
-- **让你的 agent 提：**对它说“这个结果好像不对，报告给 CalcBasis。”不需要 GitHub 账号。
-- **之后会怎样：**我们对照出处核对。确认的错误会修正，并写进[公开勘误](https://calcbasis.com/errata/)；你愿意的话会署上你的名字。
+- **在 GitHub 上**：[提一个 issue](https://github.com/CalcBasis/calcbasis/issues/new/choose)，用中文写也可以。
+- **让你的 agent 提**：对它说“这个结果好像不对，报告给 CalcBasis。”不需要 GitHub 账号。
+- **之后会怎样**：我们对照出处核对。确认的错误会修正，并写进[公开勘误](https://calcbasis.com/errata/)；你愿意的话会署上你的名字。
 
 ## 为什么可信
 

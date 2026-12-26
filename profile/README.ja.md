@@ -53,9 +53,9 @@ AISC 360、EN 1993、GB 50017、ASME B31.3、ASME VIII、GB/T 150、GB/T 151、A
 
 答えがわかっている計算を試してみてください。教科書の例題、ご自身の計算表、完了した案件など何でもかまいません。結果が合わないとき、必要な計算がないときは、お知らせください。確信がなくても大丈夫です。
 
-- **GitHub で：**[issue を作成](https://github.com/CalcBasis/calcbasis/issues/new/choose)してください。
-- **エージェントから：**「この結果はおかしいようです。CalcBasis に報告して」と伝えてください。GitHub アカウントは不要です。
-- **その後の流れ：**出典と照合して確認します。確認された誤りは修正し、[公開の正誤表](https://calcbasis.com/errata/)に掲載します。ご希望の場合はお名前も記載します。
+- **GitHub で**：[issue を作成](https://github.com/CalcBasis/calcbasis/issues/new/choose)してください。
+- **エージェントから**：「この結果はおかしいようです。CalcBasis に報告して」と伝えてください。GitHub アカウントは不要です。
+- **その後の流れ**：出典と照合して確認します。確認された誤りは修正し、[公開の正誤表](https://calcbasis.com/errata/)に掲載します。ご希望の場合はお名前も記載します。
 
 ## 信頼できる理由
 
